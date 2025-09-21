@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "HiveLocker - Password Strength Checker",
+  "version": "1.0",
+  "description": "Calculates password entropy and shows strength while typing.",
+  "icons": {
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "run_at": "document_idle",
+      "all_frames": true,
+      "js": ["base.js"],
+      "css": ["style.css"]
+    }
+  ]
+}
