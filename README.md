@@ -14,7 +14,6 @@ Entropy = length × log2(pool size)
 Entropy=length×log2(pool size)
 
 where:
-
 length = number of characters in the password
 
 pool size = number of possible characters used (e.g. 26 lowercase, 26 uppercase, 10 digits, ~33 symbols)
